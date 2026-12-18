@@ -1,0 +1,18 @@
+# Trava do juiz Opus na T3r do AV1, ANTES de qualquer leitura e da chave. 16 chamadas.
+# Base: /srv/triatlo/julgamentos/av1-t3r/opus. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+460d82593d3402e883f9d1efae8c75564491e2cf4c7eeb4f625fbe591202ef09  par-1-AB/resultado.json
+bfe0c14166439d39865354faaea3ee222fe7f7a8500c6dd8d72e28d9ab8e1a24  par-1-BA/resultado.json
+e5f75cad65c244b38e32335a1c33cf5c3fe03ffc337168bcd8e264eee5cf110b  par-2-AB/resultado.json
+e6cb9c36c3abb0b2641c7d90e3a7716b5afc4e738612ddde67e080d15b41966d  par-2-BA/resultado.json
+6d942633bfd40bb2c98a64a251c6cd6e31f9cad5c7fec2095bd4a1522aa0f27a  par-3-AB/resultado.json
+083fe4204d263d1e6b4af001ecf66b9085433ab60ccab845300ac32ae7aae9ce  par-3-BA/resultado.json
+5ddd5bae28ed0059da6ec31778ba53dfe2b60c1f68d4468dfcb8b737b9315516  par-4-AB/resultado.json
+26d80df7952849bc28b051bcdca7f521c36adf0537361a55abaa445bc3c290bb  par-4-BA/resultado.json
+651324224a1b362817bf7abf7844be42d78b8e2558aaf5e6a8924a18a025a4d2  chk-adad3f54/resultado.json
+86586d7246971b3d35de82780250b6f006a3c0bc2fb3cdb8cdbf95d93c0aae0e  chk-e69f32fc/resultado.json
+2af551eb65ec0bc73b67e7f33ef5e0b18bae3db9ffbc28644cb2c5d18ef20992  chk-87c90ac6/resultado.json
+5e71303075785b1f9bc7070dc17aed07b192858f89c0c784025d852161e78499  chk-9686f01f/resultado.json
+919ad51a963ca86256be305957dbc7f523eff15c0b97368994c711c8b2dcf58f  chk-902f2bcc/resultado.json
+5d912aec154aa4f54186e741c1efe14b9e89d6ffb2e50d686ebf02867614614f  chk-4b14a0da/resultado.json
+415f52b6361bdf8c797a7f2818460a71a33459689e6c3de88eddcc8c07cac721  chk-be0211a7/resultado.json
+41eb120ba2123720b4f327e8e0ebf166bf345a57c953cc1a725ad3a1d9d7a5d5  chk-08efc2b5/resultado.json

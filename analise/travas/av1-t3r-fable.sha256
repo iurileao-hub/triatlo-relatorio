@@ -1,0 +1,18 @@
+# Trava do juiz fable na T3r do AV1, ANTES de qualquer leitura e da chave. 16 chamadas.
+# Base: /srv/triatlo/julgamentos/av1-t3r/fable. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+a4469a33482a92f12b9eab414cc4cc4e3d79c66d8ead7241a529c42f6c512c6a  par-1-AB/resultado.json
+c77d7c64dae1898252504e952e3784274828de5616f9708653c581eced27a6a4  par-1-BA/resultado.json
+8d56ee8ee18c9e4aa964c472ad0fd736bbcca8a3562152a10f54d4148a1de0cc  par-2-AB/resultado.json
+263ff611cdbe0e799ae3e450579f87f4626cb145312fe7aa63d3f56a0d13bae9  par-2-BA/resultado.json
+201e6fe2ef6c31eea094d329a08ba630fa154e3249ba6a93caf932b736b5c7de  par-3-AB/resultado.json
+9f862c1edbdb7dcacc58d8758d4d7310e5cd7b49c6e0c55ce7825121edd1c000  par-3-BA/resultado.json
+4493f562a3b2284a3fe0eb02d72478dbb088353aac6b707215af4feb4a7e9e42  par-4-AB/resultado.json
+20bb94b7ad88ba744d837c8a0ad2b1d4e783da30debf7013e550f910c7ebf9f9  par-4-BA/resultado.json
+6661e5053a4f35c3c5876b0f955793668588554e92a4ca3dcd91cc488323bec3  chk-adad3f54/resultado.json
+99a141d3037c4c9b1a902e390643bd01bb99025dda2d1946d217bd1a2693835b  chk-e69f32fc/resultado.json
+54e1786fb7c6cc904eac8c9f5023a0f64490eacb33781ef11aa54d03ec3fc790  chk-87c90ac6/resultado.json
+6ba4d1e2a127ac2eea180fd54ca45f2b634281d71fe19067042677d1983e78de  chk-9686f01f/resultado.json
+2a0928756310919b770139b24b95ab1eb786be56cf7ce47bafb9e895d2c68578  chk-902f2bcc/resultado.json
+a78bfde84d28a52106573b728268e05d4751b3145a62fb62b45781bf2f3f8fcd  chk-4b14a0da/resultado.json
+3a32f66e18e869157ba28a363e81caba65fe38f53e19ad109bd985e0e5688f10  chk-be0211a7/resultado.json
+da08ab3e301a13ed43ffe346343d946f68fbebf8bd2559187289879348a26bdd  chk-08efc2b5/resultado.json

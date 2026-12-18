@@ -1,0 +1,29 @@
+# Braços do Triatlo (esforço high em todos; ver protocolo §1)
+[braco.A]
+cli = "claude"
+modelo = "claude-fable-5-2"
+
+[braco.B]
+cli = "claude"
+modelo = "claude-opus-5-5"
+
+[braco.C]
+cli = "codex"
+modelo = "gpt-6.2-astra"
+
+[braco.D]
+cli = "codex"
+modelo = "gpt-6.2-sol"
+
+[braco.E]
+cli = "agy"
+modelo = "gemini-4-carbon-high"
+
+[braco.F]
+cli = "agy"
+modelo = "gemini-4-neon-high"
+
+# Braço-ponte: mesmo modelo do B, harness do agy (efeito do harness). Fora do ranking dos seis.
+[braco.P]
+cli = "agy"
+modelo = "claude-opus-5-5-high"

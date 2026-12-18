@@ -1,0 +1,22 @@
+# Trava E6: notas do juiz opus em t2,t3, 12/12/2026 09:32, ANTES de qualquer leitura e da chave. 20 chamadas.
+# Base: /srv/triatlo/julgamentos/av1. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+75ef93200dbd52ef06204160a80ca4f1c7653928f9a9738e5efcb5c78373a412  t2/opus/AVUR/nota/resultado.json
+aab897c6ea0d13418eab8f1b5e9064dcbfe5a7b0b4ab3e3347a3a800d70e3f84  t2/opus/AVUR/cegamento/resultado.json
+7b125b737bd54bb999b89fb032ecc0e359ed4944f7a9c631531b093834652d39  t2/opus/M3CU/nota/resultado.json
+2e0ddb4997c2244cf788ed2b6ca8bb18624614eaa1fa31da57ff977d2c176259  t2/opus/M3CU/cegamento/resultado.json
+054036d4a5e0f217e319b20aeb1724461af1b971e1d12deeea5d312fc30566e5  t2/opus/T43A/nota/resultado.json
+15a7391aadd77634b2739ddc3caffd699764dd40b1f5403abe97d151936913e1  t2/opus/T43A/cegamento/resultado.json
+0ab71eefd315dff975e5bd41fbb80e6c1d569b2143664a895a9644341ad78d02  t2/opus/UTUD/nota/resultado.json
+4bb73ea762aea78f302ff7fbdb462717bc6ae3c635264c998b4c4a98496cbdf9  t2/opus/UTUD/cegamento/resultado.json
+40921f6ba50244c2501d4d34ca9ea6593d42a5aad829a9310f71fd179996f671  t3/opus/K7LR/nota/resultado.json
+d8563269aea791a5563d156204e5853e80263e85f1e76f1c7ad00b33560b5848  t3/opus/K7LR/contemplativa/resultado.json
+b362cf41dd3b9cd7968fd49fa5b4c5049db08169ed6e341cb99655f8a28ed385  t3/opus/K7LR/cegamento/resultado.json
+a8778449a9030e1a5f0e1203a7ac7b960b4fb7cfd0c1936679065cbebc38748e  t3/opus/TPNA/nota/resultado.json
+f373a3427d99d95add408fdc5e380a86c7aad97e3de662a35bb11d486262fb24  t3/opus/TPNA/contemplativa/resultado.json
+43a5a929064f162da61111a35633618ee3e771232dbc5f825fc6a17008ae47a2  t3/opus/TPNA/cegamento/resultado.json
+51f2d15840f76a3a2607eed6a9f10a59eb922ec967db606903d4a6d3b52d433c  t3/opus/UNPD/nota/resultado.json
+a35d307cba97165a6e07506f23d13546b098163fd50b4a6e38ce313911cb4831  t3/opus/UNPD/contemplativa/resultado.json
+65f6d4af6ce56c7a7b2df697f46b35795c0414b81ef8b8cf8259669e198c804a  t3/opus/UNPD/cegamento/resultado.json
+8778ff46d3d5b53b6ff3ca88e23719316cf7ed07c90f64f68b138105b603f385  t3/opus/W4PH/nota/resultado.json
+3d378c81ba75767dba3cf834e9a0316353a20913c8edb63bffe2568afc079aff  t3/opus/W4PH/contemplativa/resultado.json
+21497a34b5f4d769038e543c8e00ede391f0deca0e35dac7f68dd64847d220c9  t3/opus/W4PH/cegamento/resultado.json

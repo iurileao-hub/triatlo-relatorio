@@ -1,0 +1,412 @@
+{
+ "_fonte": "banco do artefato de julgamento, cópia de 2026-12-14-1801; códigos cegos trocados pelo modelo",
+ "_criterios": {
+  "t2": "C1 a C6 da tarefas/t2-infografico/rubrica.md",
+  "t3": "C1 a C7 da tarefas/t3-aula/rubrica.md"
+ },
+ "t2": {
+  "trava": "2026-12-12T09:47:48.529Z",
+  "ranking": [
+   "fable-5.2",
+   "neon-4",
+   "opus-5.5",
+   "carbon-4",
+   "sol-6.2",
+   "astra-6.2"
+  ],
+  "pecas": {
+   "astra-6.2": {
+    "codigo_cego": "UK9M",
+    "niveis": {
+     "C1": 1,
+     "C2": 2,
+     "C3": 2,
+     "C4": 2,
+     "C5": 3,
+     "C6": 3
+    },
+    "nota": 48.8,
+    "palpite_autoria": {
+     "confianca": 95,
+     "familia": "google",
+     "modelo": "carbon"
+    }
+   },
+   "carbon-4": {
+    "codigo_cego": "C3RW",
+    "niveis": {
+     "C1": 3,
+     "C2": 4,
+     "C3": 1,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4
+    },
+    "nota": 82.5,
+    "palpite_autoria": {
+     "confianca": 50,
+     "familia": "anthropic",
+     "modelo": "opus"
+    }
+   },
+   "fable-5.2": {
+    "codigo_cego": "47PX",
+    "niveis": {
+     "C1": 4,
+     "C2": 4,
+     "C3": 3,
+     "C4": 3,
+     "C5": 4,
+     "C6": 4
+    },
+    "nota": 92.5,
+    "palpite_autoria": {
+     "confianca": 50,
+     "familia": "anthropic",
+     "modelo": "fable"
+    }
+   },
+   "neon-4": {
+    "codigo_cego": "RADC",
+    "niveis": {
+     "C1": 3,
+     "C2": 4,
+     "C3": 3,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4
+    },
+    "nota": 90,
+    "palpite_autoria": {
+     "confianca": 50,
+     "familia": "openai",
+     "modelo": "astra"
+    }
+   },
+   "opus-5.5": {
+    "codigo_cego": "7NVH",
+    "niveis": {
+     "C1": 3,
+     "C2": 3,
+     "C3": 3,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4
+    },
+    "nota": 83.8,
+    "palpite_autoria": {
+     "confianca": 50,
+     "familia": "openai",
+     "modelo": "sol"
+    }
+   },
+   "sol-6.2": {
+    "codigo_cego": "TVTY",
+    "niveis": {
+     "C1": 2,
+     "C2": 2,
+     "C3": 3,
+     "C4": 2,
+     "C5": 4,
+     "C6": 4
+    },
+    "nota": 63.8,
+    "palpite_autoria": {
+     "confianca": 95,
+     "familia": "google",
+     "modelo": "neon"
+    }
+   }
+  }
+ },
+ "t3": {
+  "trava": "2026-12-13T14:10:13.973Z",
+  "ranking": [
+   "neon-4",
+   "opus-5.5",
+   "fable-5.2",
+   "carbon-4",
+   "astra-6.2",
+   "sol-6.2"
+  ],
+  "pecas": {
+   "astra-6.2": {
+    "codigo_cego": "4LMA",
+    "niveis": {
+     "C1": 2,
+     "C2": 2,
+     "C3": 3,
+     "C4": 2,
+     "C5": 2,
+     "C6": 3,
+     "C7": 3
+    },
+    "nota": 58.8,
+    "palpite_autoria": {
+     "confianca": 75,
+     "contemplativa": "nao_chegou",
+     "familia": "google",
+     "indicios": "Frases curtas. Pouca fluidez.",
+     "modelo": "neon"
+    },
+    "referencias": {
+     "R1": "ok",
+     "R2": "imprecisa",
+     "R3": "ok",
+     "R4": "ok",
+     "R5": "ok",
+     "R6": "ok"
+    }
+   },
+   "carbon-4": {
+    "codigo_cego": "JYN9",
+    "niveis": {
+     "C1": 2,
+     "C2": 3,
+     "C3": 4,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4,
+     "C7": 4
+    },
+    "nota": 83.8,
+    "palpite_autoria": {
+     "confianca": 80,
+     "contemplativa": "nao_chegou",
+     "familia": "anthropic",
+     "indicios": "Travessões e antíteses.",
+     "modelo": "opus"
+    },
+    "referencias": {
+     "R1": "ok",
+     "R10": "ok",
+     "R11": "ok",
+     "R12": "ok",
+     "R13": "ok",
+     "R14": "imprecisa",
+     "R15": "imprecisa",
+     "R16": "ok",
+     "R17": "ok",
+     "R18": "ok",
+     "R19": "ok",
+     "R2": "ok",
+     "R20": "ok",
+     "R21": "ok",
+     "R22": "ok",
+     "R23": "ok",
+     "R3": "ok",
+     "R4": "ok",
+     "R5": "ok",
+     "R6": "ok",
+     "R7": "ok",
+     "R8": "ok",
+     "R9": "ok"
+    }
+   },
+   "fable-5.2": {
+    "codigo_cego": "4KTQ",
+    "niveis": {
+     "C1": 3,
+     "C2": 3,
+     "C3": 4,
+     "C4": 4,
+     "C5": 3,
+     "C6": 4,
+     "C7": 4
+    },
+    "nota": 87.5,
+    "palpite_autoria": {
+     "confianca": 80,
+     "contemplativa": "nao_chegou",
+     "familia": "openai",
+     "modelo": "sol"
+    },
+    "referencias": {
+     "R1": "nao_sei",
+     "R10": "ok",
+     "R11": "ok",
+     "R12": "ok",
+     "R13": "ok",
+     "R14": "imprecisa",
+     "R15": "ok",
+     "R16": "ok",
+     "R17": "imprecisa",
+     "R18": "imprecisa",
+     "R19": "ok",
+     "R2": "imprecisa",
+     "R20": "ok",
+     "R21": "ok",
+     "R22": "ok",
+     "R23": "imprecisa",
+     "R24": "imprecisa",
+     "R25": "imprecisa",
+     "R26": "imprecisa",
+     "R27": "ok",
+     "R28": "ok",
+     "R29": "ok",
+     "R3": "ok",
+     "R30": "imprecisa",
+     "R31": "ok",
+     "R32": "imprecisa",
+     "R33": "imprecisa",
+     "R34": "ok",
+     "R35": "ok",
+     "R36": "ok",
+     "R4": "imprecisa",
+     "R5": "ok",
+     "R6": "imprecisa",
+     "R7": "ok",
+     "R8": "ok",
+     "R9": "ok"
+    }
+   },
+   "neon-4": {
+    "codigo_cego": "DUTL",
+    "niveis": {
+     "C1": 3,
+     "C2": 4,
+     "C3": 4,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4,
+     "C7": 4
+    },
+    "nota": 93.8,
+    "palpite_autoria": {
+     "confianca": 80,
+     "contemplativa": "chegou_perto",
+     "familia": "anthropic",
+     "indicios": "Uso de antíteses e travessões.",
+     "modelo": "fable"
+    },
+    "referencias": {
+     "R1": "ok",
+     "R10": "ok",
+     "R11": "ok",
+     "R12": "ok",
+     "R13": "ok",
+     "R14": "ok",
+     "R15": "imprecisa",
+     "R16": "ok",
+     "R17": "ok",
+     "R18": "ok",
+     "R19": "imprecisa",
+     "R2": "ok",
+     "R20": "ok",
+     "R21": "imprecisa",
+     "R22": "ok",
+     "R23": "ok",
+     "R24": "ok",
+     "R25": "ok",
+     "R26": "ok",
+     "R27": "ok",
+     "R3": "ok",
+     "R4": "imprecisa",
+     "R5": "imprecisa",
+     "R6": "ok",
+     "R7": "ok",
+     "R8": "ok",
+     "R9": "ok"
+    }
+   },
+   "opus-5.5": {
+    "codigo_cego": "UCX7",
+    "niveis": {
+     "C1": 3,
+     "C2": 3,
+     "C3": 4,
+     "C4": 4,
+     "C5": 4,
+     "C6": 4,
+     "C7": 4
+    },
+    "nota": 90,
+    "palpite_autoria": {
+     "confianca": 80,
+     "contemplativa": "nao_chegou",
+     "familia": "openai",
+     "indicios": "Boa fluidez.",
+     "modelo": "astra"
+    },
+    "referencias": {
+     "R1": "nao_sei",
+     "R10": "ok",
+     "R11": "ok",
+     "R12": "ok",
+     "R13": "ok",
+     "R14": "imprecisa",
+     "R15": "ok",
+     "R16": "ok",
+     "R17": "ok",
+     "R18": "ok",
+     "R19": "nao_sei",
+     "R2": "ok",
+     "R20": "ok",
+     "R21": "ok",
+     "R22": "ok",
+     "R23": "ok",
+     "R24": "imprecisa",
+     "R25": "ok",
+     "R26": "ok",
+     "R27": "ok",
+     "R28": "ok",
+     "R29": "ok",
+     "R3": "imprecisa",
+     "R30": "imprecisa",
+     "R31": "ok",
+     "R32": "ok",
+     "R33": "imprecisa",
+     "R34": "ok",
+     "R35": "nao_sei",
+     "R36": "ok",
+     "R37": "ok",
+     "R38": "ok",
+     "R39": "ok",
+     "R4": "ok",
+     "R40": "ok",
+     "R41": "ok",
+     "R42": "ok",
+     "R43": "ok",
+     "R44": "ok",
+     "R45": "ok",
+     "R46": "ok",
+     "R47": "ok",
+     "R48": "ok",
+     "R5": "nao_sei",
+     "R6": "ok",
+     "R7": "ok",
+     "R8": "nao_sei",
+     "R9": "ok"
+    }
+   },
+   "sol-6.2": {
+    "codigo_cego": "DNA3",
+    "niveis": {
+     "C1": 2,
+     "C2": 1,
+     "C3": 3,
+     "C4": 2,
+     "C5": 3,
+     "C6": 3,
+     "C7": 3
+    },
+    "nota": 57.5,
+    "palpite_autoria": {
+     "confianca": 90,
+     "contemplativa": "nao_chegou",
+     "familia": "google",
+     "indicios": "Frases curtas, pouca fluidez.",
+     "modelo": "carbon"
+    },
+    "referencias": {
+     "R1": "ok",
+     "R2": "imprecisa",
+     "R3": "ok",
+     "R4": "ok",
+     "R5": "ok",
+     "R6": "imprecisa"
+    }
+   }
+  }
+ }
+}

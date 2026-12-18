@@ -1,0 +1,69 @@
+# Preços oficiais de API (USD por milhão de tokens), tier padrão (não batch, não flex, não fast).
+# Régua única do Triatlo: custo = Σ tokens por classe × preço desta tabela, aplicado igualmente às três CLIs.
+# Consulta: 2026-11-30. Raciocínio/thinking é cobrado como saída nas três casas.
+#
+# Mapeamento de classes de token das CLIs → colunas:
+#   entrada       = tokens de entrada não cacheados
+#   cache_leitura = tokens lidos do cache (Claude cache_read_input_tokens; Codex cached_input_tokens; agy cache_read_tokens)
+#   cache_escrita = tokens gravados no cache (Claude cache_creation_input_tokens; Codex cache_write_input_tokens)
+#   saida         = saída + raciocínio (Claude output_tokens já inclui; Codex output_tokens + reasoning_output_tokens; agy output_tokens, ver nota)
+
+consulta = "2026-11-30"
+
+[modelos.claude-fable-5-2]
+entrada = 8.00
+cache_leitura = 0.20
+cache_escrita = 10.00        # TTL 5 min (1,25×)
+cache_escrita_1h = 16.00     # TTL 1 h (2×): é o que o Claude Code usa (medido no piloto, 30/11)
+saida = 40.00
+fonte = "https://platform.claude.com/docs/en/about-claude/pricing (via skill claude-api, tabela em cache de 2026-11-03; shared/models.md)"
+
+[modelos.claude-opus-5-5]
+entrada = 4.00
+cache_leitura = 0.20
+cache_escrita = 5.00         # TTL 5 min = 1,25 × 4,00
+cache_escrita_1h = 8.00      # TTL 1 h = 2 × 4,00; conferido: régua = custo informado pelo Claude Code ao centavo (piloto t1-B, US$ 1,7749)
+saida = 20.00
+fonte = "https://platform.claude.com/docs/en/about-claude/pricing (via skill claude-api, tabela em cache de 2026-11-03; cache_escrita DERIVADA do multiplicador 1,25×, não lida em tabela)"
+
+[modelos.gpt-6-2-astra]
+id = "gpt-6.2-astra"
+entrada = 8.00
+cache_leitura = 0.40
+cache_escrita = 10.00        # retenção 30 min; 12 h = 20.00
+saida = 40.00
+fonte = "https://developers.openai.com/api/docs/pricing (lida em 2026-11-30; também openai.com/api/pricing)"
+nota = "Blogs de terceiros citam tier >272K de entrada (16/0,80/60); a página oficial lida não mostrou tier de contexto longo. Conferir se alguma execução passar de 272K num único request."
+
+[modelos.gpt-6-2-sol]
+id = "gpt-6.2-sol"
+entrada = 2.00
+cache_leitura = 0.10
+cache_escrita = 2.50         # retenção 30 min; 12 h = 5.00
+saida = 10.00
+fonte = "https://developers.openai.com/api/docs/pricing (lida em 2026-11-30)"
+
+[modelos.gemini-4-carbon]
+id = "gemini-4-carbon"
+entrada = 4.00
+cache_leitura = 0.20
+cache_escrita = 0.00         # só cache implícito; sem cobrança de escrita
+saida = 20.00
+fonte = "https://ai.google.dev/gemini-api/docs/pricing (lida em 2026-11-30)"
+nota = "PREÇO MUDA À MEIA-NOITE: até 30/11/2026 é 2,00 / 0,10 / 10,00 (promocional); a partir de 01/12/2026 é 4,00 / 0,20 / 20,00. Tabela usa o preço vigente a partir de 01/12 (proposta: o teste roda majoritariamente em 01/12 e o post será lido depois; decisão a confirmar com Iúri). Promocional guardado abaixo para relatório de sensibilidade."
+promocional_ate_2026_11_30 = { entrada = 2.00, cache_leitura = 0.10, saida = 10.00 }
+
+[modelos.gemini-4-neon]
+id = "gemini-4-neon"
+entrada = 3.00
+cache_leitura = 0.15
+cache_escrita = 0.00         # só cache implícito
+saida = 15.00
+fonte = "https://ai.google.dev/gemini-api/docs/pricing (lida em 2026-11-30)"
+
+# Braço-ponte P (Opus 5.5 servido pelo agy): custo calculado com o preço Anthropic de claude-opus-5-5
+# (mesmo modelo; a régua é o preço do modelo, não de quem serve).
+#
+# Nota sobre o agy: o JSON headless traz output_tokens e thinking_tokens separados. No smoke de 30/11
+# (Carbon, "ok"), output_tokens=4533 e thinking_tokens=4528, ou seja, output_tokens JÁ inclui o raciocínio.
+# Não somar os dois (dupla contagem). Confirmar no piloto com uma resposta longa.

@@ -1,0 +1,32 @@
+# Trava E6: notas do juiz sol em t2,t3, 04/12/2026 20:08, ANTES de qualquer leitura e da chave. 30 chamadas.
+# Base: /srv/triatlo/julgamentos/placar. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+8cc368641e8308e6eca5147243afbd1a7e4859aad802918b35e230ca4a05dede  t2/sol/47PX/nota/resultado.json
+c754f6e8d117554c05b537d216e02628ba27d848ade0c74794d2383c7ef08972  t2/sol/47PX/cegamento/resultado.json
+f648072783c97426871d38498d46ab4e92bac383eaa98652aef071846974f83b  t2/sol/7NVH/nota/resultado.json
+68a3ce5f71133bff857e6685a0a598214fa8061b345357907e9cf97757d896df  t2/sol/7NVH/cegamento/resultado.json
+d562594c42737ef4f8dddf35e65e60cd4e157d439c807df92315076444fa68dd  t2/sol/C3RW/nota/resultado.json
+e4d6ad097b75fb927f78656f3380c8d8e5aebdd604f257a5d95235eb97ac74af  t2/sol/C3RW/cegamento/resultado.json
+624d7db5b4aeb610fe987d656b215bb225c53b8067fd14d95b2dad5709cc3376  t2/sol/RADC/nota/resultado.json
+302babeb5cb082006b1f9309f0732b5af1a087eeb5677dc652e97117c589c3cd  t2/sol/RADC/cegamento/resultado.json
+277116be7d89a79fbb2dd320bff29d5337c4d86fc3a5d439f5fd6143600f2a50  t2/sol/TVTY/nota/resultado.json
+9b45bcd4d3d9f34733c8d825db45c633b7e2c4573bed23b685abd4b6755c21b1  t2/sol/TVTY/cegamento/resultado.json
+02b909b31b22d37387b13cde253b10add5996918fdb26e6a0fef959e6067983e  t2/sol/UK9M/nota/resultado.json
+5f8bedeb3deda39e6f3902589988faf83816fab18fe14954e30333b56ac3577e  t2/sol/UK9M/cegamento/resultado.json
+a0a4394baa7d019869fcd60ca6795813c83f7f279b4cc0ab5fa3ff7b5bf86f22  t3/sol/4KTQ/nota/resultado.json
+bd74fa82c5f0107a4e3a8cbdd290d5c855d2f76dbda5d7a7c90887f80aa5d3cd  t3/sol/4KTQ/contemplativa/resultado.json
+ff04233da3e0ab51e9c890ba6a6bf2b67d81fb902262512bf87974d76b1da9a9  t3/sol/4KTQ/cegamento/resultado.json
+2a3e5d856cff5d55c0fb94e8c3339f0bd9f87ab1450a18390217b7f5ff2284d3  t3/sol/4LMA/nota/resultado.json
+a77952e4c91c08a63ca96d587bd76da6fb86632427db2025a4d78c018dc693b2  t3/sol/4LMA/contemplativa/resultado.json
+5d629d7757fefac901acd6e24621e1858cd80973fcbc94248f9f011f3f99d1f6  t3/sol/4LMA/cegamento/resultado.json
+8cb40c31313c5dacfcac33c268c812c624341c01729c9a1e99bac0a337160c36  t3/sol/DNA3/nota/resultado.json
+b8b4d2d90e7ad3b34f83c0f0537fb6fa08459f3df380d5898bde5717cb8041dc  t3/sol/DNA3/contemplativa/resultado.json
+a6a2391f093767dbdba53072de4c27aff7be036b1fc79d003223373a9c690f40  t3/sol/DNA3/cegamento/resultado.json
+f45f7e3c6a2009bfd5489ae459acc830dfd3c4ab5cbdf8087c86b0dfc03233f1  t3/sol/DUTL/nota/resultado.json
+3cc78bb2a4a786442ce5b6f7d52ddfe9f69886b624a9b1c86f2e41a83f1d4543  t3/sol/DUTL/contemplativa/resultado.json
+4efc0788c8de8c01d468aee387b33bf69a2336aff030d607945dce109a2a0a22  t3/sol/DUTL/cegamento/resultado.json
+f4ea33bf30f294e1c79c9da8f682305c6f05675eb1f101f3a1d8b2daf6688bb0  t3/sol/JYN9/nota/resultado.json
+f295185ab7349c49e3db0df45959d9e62aca5d241cebce6b1306360d5eea3f0d  t3/sol/JYN9/contemplativa/resultado.json
+9e486fdec59a09baea31cd3ae14d793607933e3034a72c603997e5aaf389a961  t3/sol/JYN9/cegamento/resultado.json
+c497a587f646fa33732e60eb3351a7a5fc2708fe02e44b5fcedd1ec5344df184  t3/sol/UCX7/nota/resultado.json
+cc62617842e9121987f5e1c25b62cd87a02ceb8880079f117333e3af497c2d1e  t3/sol/UCX7/contemplativa/resultado.json
+cdc76251349b772dae3bdff49494f7ae43f314c6721cbb8dc6f62c804de88993  t3/sol/UCX7/cegamento/resultado.json

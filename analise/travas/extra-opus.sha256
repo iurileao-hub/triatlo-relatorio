@@ -1,0 +1,21 @@
+# Trava extra (v1 + réplicas extras; DEPOIS da chave, exploratório): notas do juiz opus em t2,t3, 15/12/2026 07:02, ANTES de qualquer leitura das notas. 19 chamadas.
+# Base: /srv/triatlo/julgamentos/extra. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+ccdb9a51559640a907656c85d700e7de519824fa4c084f8a9e0416c3d6ba5e5d  t2/opus/3K4V/nota/resultado.json
+d867a3261164f1c151a26428293a7b68451a4586226f139fc070033e358e25a0  t2/opus/9MXH/nota/resultado.json
+c84122cafad542b923c5c9af6f2ba71794660fae2965af531d4d28dec5414a74  t2/opus/DNFL/nota/resultado.json
+442dd93734d23e544e9e37e26e4c9f3ff331abeaac5923f1c6df42614e24457f  t2/opus/KWVJ/nota/resultado.json
+b7e2e6925b067d499d31b92c48b97ad64bc8901f93fd84f0954a810a41c6efbc  t2/opus/MNP4/nota/resultado.json
+ad55aea7f5641badf4674cfdf5b5c4a680770ac062608570e67fee71987c6874  t2/opus/PTNL/nota/resultado.json
+5b83980c647f10655eea724943aad5e7a74bb2f2ed2e74085ac08f4734105739  t2/opus/XEWH/nota/resultado.json
+fd5b3eb0d13f415f1ad6ae4480943dcdaa6933e2ce08cfd05deaeac59c93a672  t3/opus/3HRU/nota/resultado.json
+a189b21c99910c62b1fcbceb55ab629016a9308ce0cf45d74c9c283697426128  t3/opus/4CJL/nota/resultado.json
+b4fb1b6999a35b4805b7a10d688006630a706a60dda79caebfde35d2094a9ad7  t3/opus/9JMV/nota/resultado.json
+e35e2806b25b23c40378d05a41e65e1ebd6122d9978a35b8f63b3f11c79ce165  t3/opus/A7WW/nota/resultado.json
+b9545a330fd868f092af0642c9646b18bbf6eb6c8b94df82dfc4895d6fc993b8  t3/opus/ALW9/nota/resultado.json
+f850f76605a04782f522c999efd75e75878e0cc9ec572e2d15ec89fd68633e42  t3/opus/CFV9/nota/resultado.json
+0965ab8932fdd79eee09da81f178b9113843b1040ed522f6d5f643e21fd99de4  t3/opus/CUDR/nota/resultado.json
+18ea4ed32a3debcb12ac17763e93e3bf5f926e2b5611a47c71f156f9cb7da8d5  t3/opus/EUA3/nota/resultado.json
+ccb31e158b86a3549a006fd5cd8e06fdcecd57438b8c8224e30486fa2772933c  t3/opus/F9MJ/nota/resultado.json
+4e07f1df4ae42ac12f0e78d3d58a6520cdd6a4fbce969ba6dd4a73c1072b9146  t3/opus/FL4J/nota/resultado.json
+33c55e6ad90f6f4b015e5b4061ef604a3f6262cc41ba125d8a2df5f7266c327b  t3/opus/RPX9/nota/resultado.json
+ddf4e439d2d390ed9313de7a8154d0fabf7509225f06cfe56528f891458da204  t3/opus/VLAE/nota/resultado.json

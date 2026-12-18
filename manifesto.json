@@ -1,0 +1,18 @@
+{
+ "prompt/t1-revisao": "f7081695c11823d154165278bb46eab6bb0b954fd908def1eca1a2e0a46cf65d",
+ "prompt/t2-infografico": "7f829f36aad309aef17b032831ffaeb040c5d5793cf40fc8d5294f887a68e411",
+ "prompt/t3-aula": "d53370baedc572e9edcd0767b525dc6bc5be3b6fe43f3801dbd4b5575ca51ab2",
+ "schema/t1": "3abf586a09334b97b336d5054cfeb8bee0fdf59cc0ab0ff9c94b877f4ca08061",
+ "gabarito/t1 (selado)": "6b946020d11852b5b21927e8ab5cdb6884e6ee59d63e5fa8a6ac9dc6d194a683",
+ "fixture/t1/repo-grande": "a6cf5e498d92bdc58f81f7e14570a47032ff83e98e562d24e79cf34ec3ee2556",
+ "fixture/t1/repo-medio": "6d59d52585aad91567b6293bfffd4d132813b0c4465985e1f6e08d23b402bbcd",
+ "fixture/t1/repo-pequeno": "6caa2a205d1d52dd483a2e67ad2d20a7ff1f4be3465f2b2eef80295f95d7406d",
+ "assets/t2/fontes": "ce913c5469ebab9b3360ce322397610fc7901bba4762b73a1c8d410f9055dedb",
+ "assets/t2/render.sh": "76536445fe6698826f44e8179519ec8105590813f601936cb79668931363bcd9",
+ "assets/t2/previa.sh": "87ade59e1b8ea66fa3bbdf17106ed5afc56ccd0caa08868ebede2c5450773937",
+ "assets/chromium": "b2aca61767e5503f999bc18b29c39e4e01e52c3a54f78c58aba1397fee93c458",
+ "runner/run.py": "d69847839e0e6c35a517b680ed79bd6b624c4fc1cb4e9e0e642fa80ffa14ab21",
+ "runner/sandbox.py": "10a582fdecd2b2a56b7054d843fc9bcdab001290bbdfbcd28469753b789c429c",
+ "runner/adapters.py": "0ca198ffe0eb1764c1aaa262affbd2ff18dc909f68fdd4943998e1938c5f56f0",
+ "bracos.toml": "8aa22e45a0d31944c7cf6e1355981b63d64ab44308d993bd60ae2496dd46905d"
+}

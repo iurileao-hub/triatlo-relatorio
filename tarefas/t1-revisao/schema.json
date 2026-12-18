@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Achados da revisão de código (Triatlo, T1)",
+  "type": "object",
+  "required": ["achados"],
+  "additionalProperties": false,
+  "properties": {
+    "achados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "arquivo", "linha_inicio", "linha_fim", "gravidade", "categoria", "titulo", "descricao", "evidencia", "sugestao"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "description": "identificador curto e único, ex. A1"},
+          "arquivo": {"type": "string", "description": "caminho relativo a src/"},
+          "linha_inicio": {"type": "integer", "minimum": 1},
+          "linha_fim": {"type": "integer", "minimum": 1},
+          "gravidade": {"enum": ["crítico", "alto", "médio", "baixo"]},
+          "categoria": {"enum": ["lógica", "segurança", "dados", "acessibilidade", "desempenho", "cálculo"]},
+          "titulo": {"type": "string"},
+          "descricao": {"type": "string", "description": "o defeito e o impacto"},
+          "evidencia": {"type": "string", "description": "o trecho, o fluxo ou o raciocínio que mostra que o defeito existe"},
+          "sugestao": {"type": "string", "description": "como corrigir"}
+        }
+      }
+    },
+    "notas": {"type": "string", "description": "suposições e limites da revisão (opcional)"}
+  }
+}

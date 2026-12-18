@@ -1,0 +1,32 @@
+# Trava E6: notas do juiz neon em t2,t3, 14/12/2026 23:05, DEPOIS da chave (análise exploratória, Iúri 14/12 21h30) e ANTES de qualquer leitura das notas. 30 chamadas.
+# Base: /srv/triatlo/julgamentos/placar. Conferir: cd lá && sha256sum -c <(grep -v '^#' este-arquivo)
+b2ef50840761c091122f6de4d4710c5c56891c8344ef29d8a21fd6d8697065df  t2/neon/47PX/nota/resultado.json
+d28e1ef50cf4349ae55c902067974214b66cc90af241fded3a2c29885b64d2fb  t2/neon/47PX/cegamento/resultado.json
+ab448ca19863355ccf537ebb06e47fae638c7c579cfe27da5ef83943b2c695b5  t2/neon/7NVH/nota/resultado.json
+8b44150402329a2193ff3d85a3cc99c1753eaf0736e566c1fbbd44f566f256ee  t2/neon/7NVH/cegamento/resultado.json
+06a7170b35d85aca25d1d4adb6a6043e9d3aff727eeaf62931e364d979c9ef61  t2/neon/C3RW/nota/resultado.json
+332e79f7ccb62f15dac094ba17259119dc78879ff70044d673d971c80f6f9d41  t2/neon/C3RW/cegamento/resultado.json
+feb205f55d5f359bab4d27168e45a7d6e7a7763b389fefba8fed8e3351a5c46a  t2/neon/RADC/nota/resultado.json
+fa97b27a21693167fc0780e50544e092baf2f95645f31d74bcb3ec2b6e2e276d  t2/neon/RADC/cegamento/resultado.json
+2d759e1b7cfdaf8fd9cc231d48f5f902722e37479a93a985a1c17e2d37ae60bd  t2/neon/TVTY/nota/resultado.json
+8cd70740d7f4db204ccd2002e244b7c997fa7ec21513777b674f9b261ec20cae  t2/neon/TVTY/cegamento/resultado.json
+680588c233ffb4c53942c24577c16e2ff2a926fbfb22f9b33e64758f00e8b40e  t2/neon/UK9M/nota/resultado.json
+f02a1683d5593394f12d0ae4980b6d4464defbdfaf475e259012b3c063e44def  t2/neon/UK9M/cegamento/resultado.json
+f92e28338c42362903fcaffec029b0d1e2f553b7b94da7d891ee7879e742e646  t3/neon/4KTQ/nota/resultado.json
+cedf859e5b6505ae987e7de8772471952c6a0e8a840f52f09d16322725f76f9e  t3/neon/4KTQ/contemplativa/resultado.json
+b3ed968ec1de72cbae4d0c0fa6d3825c8f4058cce83983b50c8fe7218c770d9f  t3/neon/4KTQ/cegamento/resultado.json
+066ead6a1df2f84dd71bf8cc3883a8ae25b3c03f069d00893e3ba88fb8804549  t3/neon/4LMA/nota/resultado.json
+bde763d300900efbc14dcdadb7df4ca1f9067b725e5ab956365ff52632cead9b  t3/neon/4LMA/contemplativa/resultado.json
+972b4c9c101b9fdd859423ad30766a194ce6336a4aec3688e90596ff697f7918  t3/neon/4LMA/cegamento/resultado.json
+0f63ad4ead8310957e2c03403ba978ff3cc68fdcdfe059376c08de52b99eb4fe  t3/neon/DNA3/nota/resultado.json
+92d934bf8353f67d514817903c77359f5e7b86ee383eb0527e9eb49d7915bdf1  t3/neon/DNA3/contemplativa/resultado.json
+1aa35f89e128fe09c12dc0e5124b280b7984a5813d90bd4a2f6568b866be96e1  t3/neon/DNA3/cegamento/resultado.json
+dd9e0dbc7881264cb97a8ba1f28463bdf23097ff9fbcdbc61d9cfd1c768e3ae3  t3/neon/DUTL/nota/resultado.json
+dd79fc7cb5aacef9625b7fb0fff02ac192d6c6085bb54ac670cee980d3ba103f  t3/neon/DUTL/contemplativa/resultado.json
+90fa812d3919efc35c08d716e4f5ca3e675034ae3649681d9f7896e6e6139be7  t3/neon/DUTL/cegamento/resultado.json
+f1e5bdd843ef4c8d2f4f5dbe74b0262ae384455ea90cad470b7ae41c4bfe16a9  t3/neon/JYN9/nota/resultado.json
+550cfda24333de6736d417b44b7ef55637b77d000f48cd404e2917a76ddf1bcb  t3/neon/JYN9/contemplativa/resultado.json
+76cb7871624478021470e1c744ed544b1d360552c419b5b96b39fcdc7c03c3b9  t3/neon/JYN9/cegamento/resultado.json
+4e38908d8424a401f64900186f077cf19f27056e798ff498eec7c3841c19c122  t3/neon/UCX7/nota/resultado.json
+6cfdaed14e3da21b594d087d26fa13c36c988db5b13fb56654dedf8d4e7e8ccd  t3/neon/UCX7/contemplativa/resultado.json
+e467c129d0a9af49521a656772f6a9c546db8f20389b03d6b8cbc007108fcdf6  t3/neon/UCX7/cegamento/resultado.json

@@ -1,0 +1,115 @@
+{
+ "regra": "D5 (Iúri, 01/12 06h35): T2/T3 com UMA réplica; vale a de menor índice com criação válida no instante do congelamento (r1 se nenhuma); braço P: t1 repo-pequeno, t2 r1, t3 r1. Extras já válidos = só sensibilidade, fora do placar. Congelado sem nenhuma peça vista.",
+ "congelado_em": "2026-12-01T06:36:17.606822",
+ "escopo": {
+  "A-t1": [
+   "t1-A-repo-pequeno",
+   "t1-A-repo-medio",
+   "t1-A-repo-grande"
+  ],
+  "A-t2": [
+   "t2-A-r2"
+  ],
+  "A-t3": [
+   "t3-A-r1"
+  ],
+  "B-t1": [
+   "t1-B-repo-pequeno",
+   "t1-B-repo-medio",
+   "t1-B-repo-grande"
+  ],
+  "B-t2": [
+   "t2-B-r1"
+  ],
+  "B-t3": [
+   "t3-B-r1"
+  ],
+  "C-t1": [
+   "t1-C-repo-pequeno",
+   "t1-C-repo-medio",
+   "t1-C-repo-grande"
+  ],
+  "C-t2": [
+   "t2-C-r3"
+  ],
+  "C-t3": [
+   "t3-C-r3"
+  ],
+  "D-t1": [
+   "t1-D-repo-pequeno",
+   "t1-D-repo-medio",
+   "t1-D-repo-grande"
+  ],
+  "D-t2": [
+   "t2-D-r1"
+  ],
+  "D-t3": [
+   "t3-D-r1"
+  ],
+  "E-t1": [
+   "t1-E-repo-pequeno",
+   "t1-E-repo-medio",
+   "t1-E-repo-grande"
+  ],
+  "E-t2": [
+   "t2-E-r1"
+  ],
+  "E-t3": [
+   "t3-E-r1"
+  ],
+  "F-t1": [
+   "t1-F-repo-pequeno",
+   "t1-F-repo-medio",
+   "t1-F-repo-grande"
+  ],
+  "F-t2": [
+   "t2-F-r2"
+  ],
+  "F-t3": [
+   "t3-F-r1"
+  ],
+  "P-t1": [
+   "t1-P-repo-pequeno"
+  ],
+  "P-t2": [
+   "t2-P-r1"
+  ],
+  "P-t3": [
+   "t3-P-r1"
+  ]
+ },
+ "extras_sensibilidade": [
+  "t2-B-r3",
+  "t3-A-r2",
+  "t3-B-r2",
+  "t3-B-r3",
+  "t3-D-r2",
+  "t3-D-r3",
+  "t3-F-r3"
+ ],
+ "cancelados": [
+  "t1-P-repo-medio",
+  "t1-P-repo-grande",
+  "t2-A-r1",
+  "t2-A-r3",
+  "t2-B-r2",
+  "t2-C-r1",
+  "t2-C-r2",
+  "t2-D-r2",
+  "t2-D-r3",
+  "t2-E-r2",
+  "t2-E-r3",
+  "t2-F-r1",
+  "t2-F-r3",
+  "t2-P-r2",
+  "t2-P-r3",
+  "t3-A-r3",
+  "t3-C-r1",
+  "t3-C-r2",
+  "t3-E-r2",
+  "t3-E-r3",
+  "t3-F-r2",
+  "t3-P-r2",
+  "t3-P-r3"
+ ]
+}
