@@ -62,3 +62,10 @@ do manifesto que mudaram (`runner/run.py` e `runner/sandbox.py`), o `manifesto.j
 do original fica no repositório privado. Ele aponta para pastas da máquina onde o estudo correu e depende do material
 privado acima (cópias de trabalho dos repositórios, pacotes cegos, registros de execução, julgamentos completos dos
 juízes e um módulo local de embeddings), então não roda sozinho; serve para ler como cada número foi produzido.
+
+## Licença
+
+O código (`runner/`, `juizes/`, `analise/` e os scripts de `tarefas/`) está sob a licença MIT (`LICENSE`). O texto,
+os dados, as figuras e as peças estão sob a Creative Commons Atribuição 4.0 Internacional (`LICENSE-CC-BY-4.0.txt`):
+pode reusar e adaptar, citando a fonte. As fontes tipográficas que as peças referenciam têm licença própria e não
+estão incluídas.
