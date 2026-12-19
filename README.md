@@ -5,6 +5,9 @@ código e aula integradora), numa comparação cega e pré-registrada, para um l
 (Anthropic, no Claude Code), GPT-6.2 Astra e Sol (OpenAI, no Codex), Gemini 4 Carbon e Neon (Google, no agy). Os
 resultados valem para estas versões.
 
+As três tarefas pedem capacidades diferentes. A pergunta: qual modelo entrega a melhor qualidade em cada tipo de
+tarefa, e se quem vai bem numa tarefa vai bem nas outras. O cegamento serve para que a marca não pese na nota.
+
 O relatório está em [`relatorio/relatorio.md`](relatorio/relatorio.md) e em PDF em
 [`relatorio/relatorio.pdf`](relatorio/relatorio.pdf).
 

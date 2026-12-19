@@ -6,10 +6,12 @@
 
 Que modelo de linguagem devo usar no meu trabalho? Os rankings públicos respondem pela média, em tarefas que outras
 pessoas escolheram e julgaram. Para chegar a uma resposta que valesse para mim, pedi a seis modelos três coisas que
-faço: revisar código, criar um infográfico científico e preparar uma aula que liga várias áreas. Participaram Fable
+faço e que pedem capacidades diferentes: revisar código, criar um infográfico científico e preparar uma aula que liga
+várias áreas. Queria saber qual entrega a melhor qualidade em cada tipo de tarefa e se quem vai bem numa vai bem nas
+outras. Participaram Fable
 5.2 e Opus 5.5, da Anthropic; GPT-6.2 Astra e GPT-6.2 Sol, da OpenAI; e Gemini 4 Carbon e Gemini 4 Neon, do Google.
 
-Avaliei os infográficos e as aulas sem saber quem tinha feito cada um. Três dos próprios modelos, um de cada empresa,
+Avaliei os infográficos e as aulas sem saber quem tinha feito cada um, para que a marca não pesasse na minha nota. Três dos próprios modelos, um de cada empresa,
 avaliaram os mesmos trabalhos, para eu descobrir quanto desse julgamento daria para delegar, e avaliaram também as
 revisões de código. A regra para declarar um vencedor foi registrada antes de qualquer resultado, e o que mudou no
 caminho está registrado.
@@ -17,15 +19,17 @@ caminho está registrado.
 No infográfico, o Fable venceu. Na revisão de código, o Astra ficou à frente, e na aula, o Neon, mas os primeiros
 colocados terminaram próximos demais para haver um vencedor. Os modelos avaliadores escolheram o mesmo infográfico que
 eu como o melhor, mas nenhum concordou com a minha ordem além do que o acaso explicaria, e a aula que eu preferi ficou
-em último lugar na média deles. Tentei ainda adivinhar a empresa por trás de cada trabalho e acertei 1 em 12. O Opus
-acertou os 12. E dois dos três deram notas maiores às peças da própria empresa.
+em último lugar na média deles. Depois das notas, tentei adivinhar a empresa por trás de cada trabalho e acertei 1 em 12,
+sinal de que o cegamento funcionou para mim. O Opus acertou os 12, e dois dos três juízes deram notas maiores às
+peças da própria empresa.
 
 Com os resultados na mão, procurei padrões. Modelos da mesma empresa escrevem de um jeito parecido e receberam notas
 próximas nas aulas. Como críticos, os da Anthropic comentam como um editor, e os da OpenAI, como quem confere as
 contas. Na revisão de código a empresa pesou menos, e somar as revisões de dois modelos baratos deu um resultado
 melhor que o do modelo mais caro sozinho.
 
-Saio do estudo convencido de que esses modelos não são intercambiáveis. A ordem em que os coloquei, porém, depende de
+Saio do estudo convencido de que esses modelos não são intercambiáveis. O melhor mudou com a tarefa, e quem foi bem
+numa nem sempre foi bem nas outras: o Astra liderou a revisão de código e teve a minha nota mais baixa no pôster. A ordem em que os coloquei, porém, depende de
 quem lê, e nas tarefas criativas, com um só trabalho por modelo, as diferenças têm o tamanho da variação que um mesmo
 modelo mostra de uma tentativa para outra. Mesmo a vitória do Fable no pôster cabe nela: foi o melhor pôster desta
 rodada para os quatro leitores, e o estudo não mostra que seria sempre. O que serve a qualquer pessoa, de qualquer
@@ -42,8 +46,12 @@ Ao mesmo tempo, ganhou força a ideia de que os modelos de ponta viraram commodi
 chegam ao mesmo lugar. Sempre discordei. Minha experiência diária dizia que cada um serve melhor a certas tarefas. Só
 que experiência diária mistura expectativa, hábito e preferência, e eu queria uma resposta que resistisse aos três.
 
-Montei então um teste com três tarefas tiradas do que faço, peças sem autoria à vista e a regra de decisão escrita antes
-de qualquer resultado.
+Montei então um teste com três tarefas tiradas do que faço, escolhidas para pedir capacidades diferentes: rigor para
+achar defeitos em código, criação e design presos à física num pôster, integração de áreas numa aula. A pergunta
+principal tem duas partes: qual modelo entrega a melhor qualidade em cada tipo de tarefa, e se quem vai bem numa tarefa
+vai bem nas outras. Para que a marca não pesasse na nota, julguei as peças sem autoria à vista, com a regra de decisão
+escrita antes de qualquer resultado. O cuidado era necessário, porque eu já preferia os modelos da Anthropic e o estudo
+foi coordenado com um deles (§2.2, §2.7).
 
 O método junta peças de áreas diferentes. O pré-registro e o cegamento vêm da ciência experimental. As rubricas com
 níveis descritos vêm do ensino. Os bugs reintroduzidos de propósito vêm da engenharia de software, e o modo de montar a
